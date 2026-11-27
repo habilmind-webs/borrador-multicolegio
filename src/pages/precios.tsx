@@ -4,6 +4,8 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { useT, useLang, DATOS, rich } from "@/i18n";
+import { useRouterState } from "@tanstack/react-router";
+import { HabilmindLogoLink } from "@/components/HabilmindLogoLink";
 
 
 export function PreciosPage() {
@@ -112,6 +114,7 @@ const habilmindExtras = [
 
 function PlansGrid() {
   const lang = useLang();
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
   const t = useT();
   return (
     <section className="border-b border-rule bg-surface">
@@ -130,6 +133,11 @@ function PlansGrid() {
             <h3 className="mt-4 text-xl lg:text-2xl leading-snug">
               {t("pre.hab.h3")}
             </h3>
+
+            {/* Logo oficial de Habilmind con enlace (como en superadmisiones) */}
+            <div className="mt-3 flex">
+              <HabilmindLogoLink pathname={pathname} />
+            </div>
 
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground pb-5 border-b border-rule">
               {t("pre.hab.p")}
