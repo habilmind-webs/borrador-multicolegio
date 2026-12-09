@@ -15,6 +15,8 @@ i18n.init({
   resources: { es: { translation: es }, "pt-PT": { translation: pt }, ca: { translation: ca }, en: { translation: en } },
   lng: "es",
   fallbackLng: "es",
+  // Textos vacíos ("") se muestran vacíos en vez de caer al castellano (p. ej. descripción de Emotional Play aún sin traducir).
+  returnEmptyString: true,
   keySeparator: false,
   nsSeparator: false,
   interpolation: { escapeValue: false },

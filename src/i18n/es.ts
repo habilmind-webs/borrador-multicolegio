@@ -45,6 +45,8 @@ const resources: Record<string, string> = {
   "footer.eco.habilmind.desc": "Plataforma para la excelencia de colegios.",
   "footer.eco.emotionalmind.nombre": "Emotional Mind",
   "footer.eco.emotionalmind.desc": "Programa de entrenamiento socioemocional.",
+  "footer.eco.emotionalplay.nombre": "Emotional Play",
+  "footer.eco.emotionalplay.desc": "Programa de educación emocional con teatro.",
   "footer.eco.datametra.nombre": "Datámetra",
   "footer.eco.datametra.desc": "La plataforma más avanzada de encuestas para colegios.",
   "footer.eco.superadmisiones.nombre": "Superadmisiones",

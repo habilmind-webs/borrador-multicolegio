@@ -25,6 +25,7 @@ type EcoItem = { name: string; desc: string; url: string };
 const ECOSYSTEM: EcoItem[] = [
   { name: "footer.eco.habilmind.nombre", desc: "footer.eco.habilmind.desc", url: "habilmind" },
   { name: "footer.eco.emotionalmind.nombre", desc: "footer.eco.emotionalmind.desc", url: "https://www.emotionalmind.es" },
+  { name: "footer.eco.emotionalplay.nombre", desc: "footer.eco.emotionalplay.desc", url: "https://emotionalplay.com/" },
   { name: "footer.eco.datametra.nombre", desc: "footer.eco.datametra.desc", url: "https://www.datametra.com" },
   { name: "footer.eco.superadmisiones.nombre", desc: "footer.eco.superadmisiones.desc", url: "https://www.superadmisiones.com" },
   { name: "footer.eco.superemocional.nombre", desc: "footer.eco.superemocional.desc", url: "https://www.superemocional.com" },
